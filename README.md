@@ -13,4 +13,3 @@ This is a simple command-line calculator written in Python with basic arithmetic
 
 ```bash
 python calculator.py
-git status
